@@ -1,0 +1,12 @@
+vendor/
+.env
+.env.local
+.env.*.local
+.git
+.gitignore
+.idea/
+.vscode/
+.DS_Store
+tests/
+docker-compose.yml
+Dockerfile
